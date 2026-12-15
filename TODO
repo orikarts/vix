@@ -1,0 +1,43 @@
+!clean this shit up:
+!refactor, change function names, remove boilerplate
+
+handle window resize
+and make width 2^n to fit as much on screen
+
+change prompt engine to support cursor movement and deletion from inside
+make status bar more flexible(hold, what displays, etc)
+?come up with smarter parsing technique
+
+?implement a few command line arguments
+
+add more of vim's hotkeys
+
+replace naive linear buffer with piece table
+to handle large files and history easily
+
+add history (undo/redo)
+
+add search:
+byte sequence, strings, int/uint/float of all sizes
+like that:
+
+    /2345abcd
+    /23 45 ab cd
+
+without type default to unsigned int of least size
+    /123
+
+signed of smallest size
+    /-123
+
+float if decimal point is present
+    /123.0
+
+explicit type
+    /(u32)12345
+also hex
+    /(i32)-0x12345
+
+maybe also range
+    /(u32)0x123-0x456
+    /(f32)3.14-3.15
